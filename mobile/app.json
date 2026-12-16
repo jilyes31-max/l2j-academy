@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "L2J Academy",
+    "slug": "l2j-academy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#06060a",
+    "splash": { "backgroundColor": "#06060a" },
+    "ios": {
+      "bundleIdentifier": "com.jilyes.academy",
+      "supportsTablet": true,
+      "infoPlist": { "UIUserInterfaceStyle": "Dark" }
+    },
+    "android": { "package": "com.jilyes.academy" }
+  }
+}
