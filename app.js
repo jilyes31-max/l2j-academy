@@ -110,8 +110,8 @@ function mountCartes(mid, idx) {
         '</span>' +
       '</button>' +
       '<div class="actions" id="jugement" hidden>' +
-        '<button class="btn btn--block" type="button" data-jugement="non">À revoir</button>' +
-        '<button class="btn btn--primary btn--block" type="button" data-jugement="oui">Je savais</button>' +
+        '<button class="btn" style="flex:1 1 0" type="button" data-jugement="non">À revoir</button>' +
+        '<button class="btn btn--primary" style="flex:1 1 0" type="button" data-jugement="oui">Je savais</button>' +
       '</div>';
 
     const carte = document.getElementById('carte');
