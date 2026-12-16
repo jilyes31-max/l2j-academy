@@ -165,9 +165,10 @@ export function renderAtelier() {
     '<ul class="list">' +
       '<li class="card card--tight"><div class="card__body"><h3 class="card__title">Session éclair</h3><p class="card__text">10 questions tirées dans les neuf matières, corrigées une par une.</p></div><div class="actions" style="margin-top:var(--s-3)"><a class="btn btn--primary btn--sm" href="#/session">Lancer</a></div></li>' +
       '<li class="card card--tight"><div class="card__body"><h3 class="card__title">Cartes ciblées</h3><p class="card__text">Choisis la matière, puis le chapitre : le paquet ne mélange rien d\'autre.</p></div>' +
-        '<div class="actions" style="margin-top:var(--s-3)">' + MATIERES.slice(0, 9).map(function (m) {
-          return '<a class="btn btn--sm" href="#/cartes/' + esc(m.id) + '/0">' + esc(m.nom) + '</a>';
-        }).join('') + '</div></li>' +
+        '<ul class="chips">' + MATIERES.slice(0, 9).map(function (m) {
+          const n = (m.chapitres || []).reduce(function (t, c) { return t + ((c.cartes || []).length); }, 0);
+          return '<li><a class="chip" href="#/cartes/' + esc(m.id) + '/0"><span class="chip__name">' + esc(m.nom) + '</span><span class="chip__meta">' + n + ' cartes</span></a></li>';
+        }).join('') + '</ul></li>' +
       '<li class="card card--tight"><div class="card__body"><h3 class="card__title">Mes erreurs</h3><p class="card__text">' + (s.erreurs.length ? s.erreurs.length + ' question' + (s.erreurs.length > 1 ? 's' : '') + ' en attente.' : 'Aucune erreur enregistrée pour l\'instant.') + '</p></div>' +
         '<div class="actions" style="margin-top:var(--s-3)"><a class="btn btn--sm" href="#/erreurs">Rejouer mes erreurs</a></div></li>' +
     '</ul>' +
