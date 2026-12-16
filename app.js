@@ -105,7 +105,7 @@ function mountCartes(mid, idx) {
       bar(pct(i, cartes.length), 'bar--thin') +
       '<button class="flashcard" type="button" id="carte" aria-pressed="false" aria-label="Retourner la carte">' +
         '<span class="flashcard__inner">' +
-          '<span class="face"><span class="face__label">Question</span><span class="face__text">' + esc(c.recto) + '</span><span class="face__hint">Touche pour voir la réponse</span></span>' +
+          '<span class="face face--front"><span class="face__label">Question</span><span class="face__text">' + esc(c.recto) + '</span><span class="face__hint">Touche pour voir la réponse</span></span>' +
           '<span class="face face--back"><span class="face__label">Réponse</span><span class="face__text">' + esc(c.verso) + '</span><span class="face__hint">Alors, tu savais ?</span></span>' +
         '</span>' +
       '</button>' +
